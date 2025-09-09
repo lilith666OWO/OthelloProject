@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="project2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/src/project2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
